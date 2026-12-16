@@ -79,3 +79,7 @@ you profiled the raw data is what catches the errors you introduce yourself.
 ## Download
 
 https://drive.google.com/drive/folders/1SSHNM-GTEl88qnUpadcQobJkKX2n0X7e?usp=sharing to explore interactively.
+
+---
+
+© 2026 Zar Chi Thinn. Please do not present this work as your own.
